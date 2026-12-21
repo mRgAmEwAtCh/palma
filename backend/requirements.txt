@@ -1,14 +1,14 @@
 # Runtime dependencies, pinned for reproducible images. Updated by Dependabot.
-fastapi==0.165.1
-uvicorn[standard]==0.55.0
-sqlmodel==0.0.50
+fastapi==0.168.3
+uvicorn[standard]==0.58.0
+sqlmodel==0.0.51
 pydantic-settings==2.16.4
 ansible-core==2.22.1
 ansible-runner==2.4.3
-authlib==1.9.11
-httpx2==2.17.1
+authlib==1.9.12
+httpx2==2.18.1
 itsdangerous==2.2.0
-pyyaml==6.0.4
+pyyaml==6.0.5
 packaging==26.4
 asyncssh==2.24.2
 cronsim==2.9
