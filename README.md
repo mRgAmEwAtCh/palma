@@ -419,7 +419,7 @@ All settings are environment variables (see `.env.example`): `PUBLIC_URL`, `SESS
 | pip | `backend/requirements.txt`, `backend/requirements-dev.txt` (exact pins) | minor + patch in one PR, majors separately |
 | npm | `frontend/package.json`, `package-lock.json` | minor + patch in one PR, majors separately |
 | Docker | base images in the `Dockerfile` | one PR per image |
-| GitHub Actions | `.github/workflows/*.yml` | one PR for all actions |
+| GitHub Actions | `.github/workflows/*.yml` | minor + patch in one PR, majors separately |
 
 Each PR runs the CI workflow (tests, frontend build, image build). The Ansible collection in
 `playbooks/requirements.yml` is not covered by Dependabot; the tool maintenance check in the app reports its updates.
